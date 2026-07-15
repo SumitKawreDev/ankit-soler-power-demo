@@ -1,4 +1,4 @@
-// File: F:\ankit-soler-power\app\layout.tsx
+// File: E:\ankit-soler-third\ankit-soler-power\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
